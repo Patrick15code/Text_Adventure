@@ -21,4 +21,10 @@ But I will change the language to English in the near future so all of you non-G
 I hope the code is not too "Frankensteinish" in its appearance so that the Python professionals amongst you will not carve their eyes out in pain by looking at what they are going to be confronted with.
 But if this should be the case, throw your fiercest criticism at me so I can learn from you and get the chance to be a better coder in the future.
 
-So, there is nothing more to say at this point, but have fun playing.
+So there is nothing more to say at this point than to open a new terminal on the workstation of your choice, and start the 'Main.py' file.
+
+Have fun!
+
+#=======================================================================================================================================
+
+How to start the game:    Just start the "Main.py" file in your workstation. 
