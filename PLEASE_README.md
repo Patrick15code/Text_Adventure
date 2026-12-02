@@ -25,6 +25,6 @@ So there is nothing more to say at this point than to open a new terminal on the
 
 Have fun!
 
-#=======================================================================================================================================
+============================================================================================
 
 How to start the game:    Just start the "Main.py" file in your workstation. 
