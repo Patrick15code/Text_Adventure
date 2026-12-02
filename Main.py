@@ -10,7 +10,7 @@ import random
 
 running = True                              # Condition for the gameloop to work
 line = "=" * 150                            # Variable to print lines on the screen, to make thing look more organized.
-pos_counter = 10                             # The counter of areas you have gone through (Put it to one point under the endboss-appearance number if you want a hardcore expirience).
+pos_counter = 0                             # The counter of areas you have gone through (Put it to one point under the endboss-appearance number if you want a hardcore expirience).
 Characters.monsters= [Monster.Goblin, Monster.Imp, Monster.Demon]       # Array of monster from where we draw our random monster for the fight logic
 
 
